@@ -81,10 +81,7 @@ end
 ---@param chunks table[]
 ---@return table[]
 local function with_images(chunks)
-    local ok, iconlib = pcall(require, "lvim-utils.icons")
-    if not (ok and iconlib.ui_text) then
-        return chunks
-    end
+    local iconlib = require("lvim-utils.icons")
     local glyphs = {}
     for _, g in ipairs({
         config.lens.indicator.up,
