@@ -80,6 +80,8 @@ vim.pack.add({
 })
 ```
 
+lvim-pack installs the required plugins by itself (from `lua/lvim-search/pack.lua`); with any other manager list them as above.
+
 Then:
 
 ```lua

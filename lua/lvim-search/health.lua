@@ -103,6 +103,11 @@ function M.check()
         health.error("lvim-utils is not on the runtimepath (setup() cannot merge options)")
     end
 
+    -- Everything below loads the plugin, which cannot load without lvim-utils.
+    if not ok_utils then
+        return
+    end
+
     -- ── the live state ──────────────────────────────────────────────────────
     health.start("lvim-search: state")
     local search = require("lvim-search")

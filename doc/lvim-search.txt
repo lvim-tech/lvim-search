@@ -79,6 +79,8 @@ Or with Neovim's native |vim.pack|: >lua
         "https://github.com/lvim-tech/lvim-search",
     })
 <
+lvim-pack installs the required plugins by itself (from lua/lvim-search/pack.lua);
+with any other manager list them yourself.
 Then: >lua
     require("lvim-search").setup({})
 <
